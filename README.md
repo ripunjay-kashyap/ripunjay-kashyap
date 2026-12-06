@@ -20,102 +20,26 @@ most of it has a live demo and zero users. the readmes are good though.
 
 ---
 
-## right now
-
-- **Open to AI and backend engineering roles.** [LinkedIn](https://www.linkedin.com/in/ripunjay-kashyap/) is the fastest way to reach me.
-- Mostly voice and audio AI: STT and TTS pipelines, self-hosted speech models on GPU, and audio analysis. Also multi-agent pipelines, RAG with evals, and the backend plumbing that keeps them from timing out.
-- **3x hackathon winner.** A few of the builds are in the table below.
-- B.E. Computer Science, Sathyabama Institute of Science and Technology (2021–2025).
-- Primary author of an IEEE ICISS 2025 paper on AR/VR campus navigation.
+<a href="https://www.linkedin.com/in/ripunjay-kashyap/"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/terminal.svg" width="100%" alt="whoami: Ripunjay Kashyap, AI and backend engineer in Bengaluru. Focus: voice AI, STT and TTS pipelines, self-hosted speech models. 3x hackathon winner, IEEE ICISS 2025, B.E. CSE 2025. Open to AI and backend roles." /></a>
 
 ---
 
 ## builds
 
-### voice & audio
+<p align="center">
+<a href="https://github.com/ripunjay-kashyap/soundreverse"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/soundreverse.svg" width="49%" alt="SoundReverse" /></a>
+<a href="https://github.com/ripunjay-kashyap/audio-sonic-mcp"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/audio-sonic-mcp.svg" width="49%" alt="Audio Sonic MCP" /></a>
+<a href="https://github.com/ripunjay-kashyap/zero-trust"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/zerotrust.svg" width="49%" alt="ZeroTrust Wire" /></a>
+<a href="https://github.com/ripunjay-kashyap/VoicePraxis"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/voicepraxis.svg" width="49%" alt="VoicePraxis" /></a>
+<a href="https://github.com/ripunjay-kashyap/MIMIC"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/mimic.svg" width="49%" alt="MIMIC" /></a>
+<a href="https://github.com/ripunjay-kashyap/zenic"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/zenic.svg" width="49%" alt="Zenic" /></a>
+<a href="https://github.com/ripunjay-kashyap/Quidly"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/quidly.svg" width="49%" alt="Quidly" /></a>
+<a href="https://github.com/ripunjay-kashyap/G-valuate"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/g-valuate.svg" width="49%" alt="G-valuate" /></a>
+</p>
 
-#### SoundReverse
-**Estimates the EQ, compression and gain settings used to master a track.**
-[code](https://github.com/ripunjay-kashyap/soundreverse) · [live demo](https://soundreverse.vercel.app/) · [public trace](https://smith.langchain.com/public/58461f05-d106-47c2-93a4-bbf8460f4c2a/r)
+<sub>click a card for the code. live demos are linked in each repo.</sub>
 
-<details>
-<summary><b>how it works</b></summary>
-<br>
-
-```
-track ─▶ demucs (4 stems) ─▶ analyst ─▶ critic ─┬─▶ EQ curves, compression, producer notes
-                                ▲               │
-                                └── fails check ┘  (up to 3x)
-```
-
-A LangGraph multi-agent pipeline. The model writes the reasoning; every frequency, ratio and gain comes from a YAML rules engine evaluated in Python. The critic is deterministic: four physical-impossibility checks, and the analyst goes back until it passes. A run takes 70 to 95 seconds, so jobs live on an async Supabase queue instead of inside an HTTP request.
-
-`LangGraph` `Groq` `FastAPI` `Modal` `React 19` `Supabase`
-</details>
-
-#### Audio Sonic MCP
-**An MCP server that pulls tempo, key, stems and a CLAP embedding from any song. Runs offline, no API keys.**
-[code](https://github.com/ripunjay-kashyap/audio-sonic-mcp) · [LobeHub](https://lobehub.com/mcp/ripunjay-kashyap-audio-sonic-mcp)
-
-<details>
-<summary><b>how it works</b></summary>
-<br>
-
-Demucs stem separation → librosa key and tempo → a LAION CLAP embedding → zero-shot vibe tags. The MCP server and the CLI share one engine. Calls are fire-and-forget, so long inference jobs don't block the calling agent. Without the ML extras installed, it falls back to HPSS and plain feature matrices instead of crashing.
-
-`FastMCP` `PyTorch` `Demucs` `LAION CLAP` `librosa` `Docker`
-</details>
-
-#### ZeroTrust Wire
-**Listens to a live call, fact-checks claims against the web while they're being said, and talks back with a spoken rebuttal.**
-[code](https://github.com/ripunjay-kashyap/zero-trust) · [live demo](https://zero-trust-frontend.vercel.app/)
-
-<details>
-<summary><b>how it works</b></summary>
-<br>
-
-24 kHz call audio streams in over a WebSocket and is transcribed incrementally. Claims are picked up mid-sentence and checked by three lanes in parallel (market data, live web pages captured with Playwright, entity registries). The rebuttal is voiced by Kokoro-82M, self-hosted on a serverless T4 GPU on Modal, in about 250 ms.
-
-`WebSockets` `Kokoro-82M` `Modal` `Playwright` `TinyFish` `Next.js`
-</details>
-
-### agents & retrieval
-
-#### MIMIC
-**Six AI personas test a website in parallel and report where they got stuck, with screenshots.**
-[code](https://github.com/ripunjay-kashyap/MIMIC) · [live demo](https://mimic-teal-one.vercel.app/)
-
-<details>
-<summary><b>how it works</b></summary>
-<br>
-
-Each persona (impatient, low digital literacy, power user, cautious, explorer and more) walks the same flow in its own browser, with its own action budget and frustration threshold. Personas can only interact with elements that really exist on the page, and every reported issue links to its screenshot and browser event.
-
-`LangGraph` `Playwright` `FastAPI` `Modal`
-</details>
-
-#### Zenic
-**A nutrition and exercise assistant that cites its sources and says when it doesn't know.**
-[code](https://github.com/ripunjay-kashyap/zenic) · [demo video](https://youtu.be/H_UBmU1cgM8)
-
-<details>
-<summary><b>how it works</b></summary>
-<br>
-
-Hybrid retrieval over 10,201 passages from NIH ODS, USDA and ISSN material. BM25 candidates are added before the cross-encoder rerank, per-source caps keep any one source from dominating, and when the best rerank score falls under 0.5 it pulls live USDA data instead. BMR and TDEE are computed in Python. RAGAS faithfulness 0.937, context precision 0.911, 53/53 tests passing.
-
-`LangGraph` `Starlette` `Qdrant` `bge-reranker` `Llama 3.3 70B` `RAGAS`
-</details>
-
-### hackathon builds
-
-| project | what it does | built at | links |
-|:--|:--|:--|:--|
-| **VoicePraxis** | turns narrated work videos into robot training labels: word-level transcripts aligned to the video, then the steps and the "why" behind each one | Awign Physical AI Hackathon, Bengaluru · built in one day | [code](https://github.com/ripunjay-kashyap/VoicePraxis) · [live](https://voice-praxis-tau.vercel.app) |
-| **Quidly** | a job board where companies put down $5 per applicant and lose it if they don't reply within 72 hours | PayPal AI Hackathon | [code](https://github.com/ripunjay-kashyap/Quidly) · [live](https://quidly-theta.vercel.app) · [video](https://youtu.be/hpFs0qBbj3E) |
-| **G-valuate** | one-button check for "digital arrest" scam video calls, built for elderly and first-time smartphone users | PromptWars x Quad Bengaluru | [code](https://github.com/ripunjay-kashyap/G-valuate) · [live](https://g-valuate.vercel.app) |
-
-### other things
+### everything else
 
 | project | what it does | links |
 |:--|:--|:--|
@@ -128,6 +52,13 @@ Hybrid retrieval over 10,201 passages from NIH ODS, USDA and ISSN material. BM25
 ---
 
 ## activity
+
+<img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/activity.svg" width="100%" alt="contributions over the last 12 months" />
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/hours.svg" width="49%" alt="when i commit" />
+<img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/languages.svg" width="49%" alt="top languages" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/snake-dark.svg" />
