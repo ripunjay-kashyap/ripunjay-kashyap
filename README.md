@@ -8,7 +8,7 @@
 hi, i'm ripun. ai + backend engineer in bengaluru.<br>
 3x hackathon winner. i build stuff at hackathons and on weekends.<br>
 lately it's mostly voice ai: stt, tts, audio models, self-hosted when i can.<br>
-most of it has a live demo and zero users. the readmes are good though.
+most of what's below has a live demo you can try.
 </p>
 
 <p align="center">
