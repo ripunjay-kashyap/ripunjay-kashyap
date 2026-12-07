@@ -87,7 +87,7 @@ most of what's below has a live demo you can try.
 
 | | |
 |:--|:--|
-| **voice & audio** | STT: WhisperX · Gemini transcribe · TTS: Kokoro-82M · Qwen TTS · Gemini TTS · HTDemucs · LAION CLAP · librosa · FFmpeg |
+| **voice & audio** | STT: WhisperX · Gemini transcribe · TTS: Fish Audio · Kokoro-82M · Qwen TTS (self-hosted on Modal) · Gemini TTS · HTDemucs · LAION CLAP · librosa · FFmpeg |
 | **agents & retrieval** | LangGraph · LangChain · FastMCP · Qdrant · ChromaDB · BM25 · cross-encoder rerank |
 | **models** | PyTorch · TensorFlow / Keras · XGBoost · scikit-learn · SHAP · Llama 3.3 · Gemini · Groq |
 | **backend & ops** | FastAPI · Fastify · Flask · Starlette · Go · Pydantic v2 · PostgreSQL · Supabase · Docker · Modal |
