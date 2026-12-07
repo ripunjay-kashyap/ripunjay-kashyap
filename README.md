@@ -1,12 +1,12 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,60:3A1608,100:FF5A1F&height=190&section=header&text=Ripunjay%20Kashyap&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=ships%20stuff.%20mostly%20works.&descSize=17&descAlignY=58&descAlign=50" width="100%" alt="Ripunjay Kashyap" />
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=C9D1D9&center=true&vCenter=true&width=520&lines=ai+%2B+backend+engineer+%C2%B7+bengaluru;voice+ai%3A+stt%2C+tts%2C+self-hosted+models;3x+hackathon+winner;open+to+ai+%2B+backend+roles" alt="typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=C9D1D9&center=true&vCenter=true&width=520&lines=ai+%2B+backend+engineer+%C2%B7+bengaluru;voice+ai%3A+stt%2C+tts%2C+self-hosted+models;3x+hackathon+winner;primary+author+%C2%B7+ieee+iciss+2025;open+to+ai+%2B+backend+roles" alt="typing intro" />
 </p>
 
 <p align="center">
 hi, i'm ripun. ai + backend engineer in bengaluru.<br>
-3x hackathon winner. i build stuff at hackathons and on weekends.<br>
+3x hackathon winner. primary author of a paper on ieee xplore.<br>
 lately it's mostly voice ai: stt, tts, audio models, self-hosted when i can.<br>
 most of what's below has a live demo you can try.
 </p>
@@ -46,8 +46,18 @@ most of what's below has a live demo you can try.
 | **Alerion** | flood dispatch for a Guwahati scenario: messy reports in, approved volunteer assignments and live rerouting out | [code](https://github.com/ripunjay-kashyap/Alerion) · [live](https://alerion-two.vercel.app) |
 | **P6 Resource Allocator** | levels crews and machines across several Primavera P6 construction schedules at once. readme written for civil engineers, not devs | [code](https://github.com/ripunjay-kashyap/PRC) · [live](https://prc-coral.vercel.app) |
 | **SHPSv2** | predicts remaining useful life for bridges from sensor data, with SHAP explanations | [code](https://github.com/ripunjay-kashyap/shps-v2) · [live](https://huggingface.co/spaces/Ripunk/shps-v2) |
-| **Campus Navigation POC** | web demo of the AR/VR campus navigation app from my IEEE paper | [code](https://github.com/ripunjay-kashyap/campus-navigation-poc) · [live](https://campus-navigation-poc.vercel.app) |
 | **user-age-api** | Go REST API where age is computed on read, so it never goes stale | [code](https://github.com/ripunjay-kashyap/user-age-api) |
+
+---
+
+## research
+
+**AR/VR based Campus Navigation System (CNS)** · primary author<br>
+<sub>2025 7th International Conference on Intelligent Sustainable Systems (ICISS) · published on IEEE Xplore · March 2025</sub>
+
+An AR/VR navigation system for a university campus: manually collected GPS data, ARCore-based AR guidance, voice-guided and customizable routes for accessibility, and live updates for events and closures. The production app is an in-house university project; the web demo below is my independent rebuild of the concept.
+
+[paper](https://doi.org/10.1109/ICISS63372.2025.11076255) · [web demo](https://campus-navigation-poc.vercel.app) · [demo video](https://youtu.be/HJCqn9e7Oqo) · [code](https://github.com/ripunjay-kashyap/campus-navigation-poc)
 
 ---
 
