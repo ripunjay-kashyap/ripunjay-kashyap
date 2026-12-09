@@ -14,7 +14,7 @@ most of what's below has a live demo you can try.
 <p align="center">
 <a href="https://www.ripunjaykashyap.dev/"><img src="https://img.shields.io/badge/portfolio-ripunjaykashyap.dev-21262D?style=flat-square&labelColor=0D1117&logo=googlechrome&logoColor=C9D1D9" /></a>
 <a href="https://www.linkedin.com/in/ripunjay-kashyap/"><img src="https://img.shields.io/badge/LinkedIn-ripunjay--kashyap-21262D?style=flat-square&labelColor=0D1117&logo=linkedin&logoColor=C9D1D9" /></a>
-<a href="https://x.com/ripundmg"><img src="https://img.shields.io/badge/X-@ripundmg-21262D?style=flat-square&labelColor=0D1117&logo=x&logoColor=C9D1D9" /></a>
+<a href="https://x.com/ripun_dmg"><img src="https://img.shields.io/badge/X-@ripun__dmg-21262D?style=flat-square&labelColor=0D1117&logo=x&logoColor=C9D1D9" /></a>
 <a href="https://doi.org/10.1109/ICISS63372.2025.11076255"><img src="https://img.shields.io/badge/IEEE-ICISS_2025-21262D?style=flat-square&labelColor=0D1117&logo=ieee&logoColor=C9D1D9" /></a>
 </p>
 
