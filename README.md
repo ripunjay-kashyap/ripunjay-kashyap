@@ -27,13 +27,11 @@ most of what's below has a live demo you can try.
 ## builds
 
 <p align="center">
+<a href="https://github.com/ripunjay-kashyap/Guru"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/guru.svg" width="49%" alt="Guru" /></a>
 <a href="https://github.com/ripunjay-kashyap/soundreverse"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/soundreverse.svg" width="49%" alt="SoundReverse" /></a>
 <a href="https://github.com/ripunjay-kashyap/audio-sonic-mcp"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/audio-sonic-mcp.svg" width="49%" alt="Audio Sonic MCP" /></a>
-<a href="https://github.com/ripunjay-kashyap/zero-trust"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/zerotrust.svg" width="49%" alt="ZeroTrust Wire" /></a>
-<a href="https://github.com/ripunjay-kashyap/VoicePraxis"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/voicepraxis.svg" width="49%" alt="VoicePraxis" /></a>
 <a href="https://github.com/ripunjay-kashyap/MIMIC"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/mimic.svg" width="49%" alt="MIMIC" /></a>
 <a href="https://github.com/ripunjay-kashyap/zenic"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/zenic.svg" width="49%" alt="Zenic" /></a>
-<a href="https://github.com/ripunjay-kashyap/Quidly"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/quidly.svg" width="49%" alt="Quidly" /></a>
 <a href="https://github.com/ripunjay-kashyap/G-valuate"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/g-valuate.svg" width="49%" alt="G-valuate" /></a>
 </p>
 
@@ -45,8 +43,6 @@ most of what's below has a live demo you can try.
 |:--|:--|:--|
 | **Alerion** | flood dispatch for a Guwahati scenario: messy reports in, approved volunteer assignments and live rerouting out | [code](https://github.com/ripunjay-kashyap/Alerion) · [live](https://alerion-two.vercel.app) |
 | **P6 Resource Allocator** | levels crews and machines across several Primavera P6 construction schedules at once. readme written for civil engineers, not devs | [code](https://github.com/ripunjay-kashyap/PRC) · [live](https://prc-coral.vercel.app) |
-| **SHPSv2** | predicts remaining useful life for bridges from sensor data, with SHAP explanations | [code](https://github.com/ripunjay-kashyap/shps-v2) · [live](https://huggingface.co/spaces/Ripunk/shps-v2) |
-| **user-age-api** | Go REST API where age is computed on read, so it never goes stale | [code](https://github.com/ripunjay-kashyap/user-age-api) |
 
 ---
 

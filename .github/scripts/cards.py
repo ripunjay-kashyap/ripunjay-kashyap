@@ -42,13 +42,11 @@ def card(fn, cat, kind, title, desc, tags, corner):
     open(OUT+fn,'w').write(svg)
 
 C=[
+ ('guru.svg','ai tutor','agents','Guru','Finds the first wrong step in handwritten maths and physics working, checked with SymPy, without giving the answer away.',['sympy','fastapi','gemini'],'live ↗'),
  ('soundreverse.svg','voice & audio','voice','SoundReverse','Reverse-engineers the EQ, compression and gain used to master a track, from stems.',['langgraph','demucs','modal'],'live ↗'),
  ('audio-sonic-mcp.svg','voice & audio','voice','Audio Sonic MCP','MCP server that pulls tempo, key, stems and a CLAP embedding from any song. Offline, no API keys.',['fastmcp','pytorch','clap'],'mcp'),
- ('zerotrust.svg','voice & audio','voice','ZeroTrust Wire','Listens to a live call, fact-checks claims as they are said, and talks back. Self-hosted Kokoro TTS on a T4, ~250 ms.',['websockets','kokoro-82m','modal'],'live ↗'),
- ('voicepraxis.svg','voice · hackathon','voice','VoicePraxis','Narrated work video in, robot training labels out: word-level transcripts, steps and the why behind each one.',['stt','next.js','python'],'built in 1 day'),
  ('mimic.svg','agents','agents','MIMIC','Six AI personas test your site in parallel and report where they got stuck, with screenshots.',['langgraph','playwright','fastapi'],'live ↗'),
- ('zenic.svg','retrieval','agents','Zenic','Nutrition RAG that cites sources and says when it does not know. RAGAS faithfulness 0.937.',['bm25 + rerank','qdrant','ragas'],'demo ↗'),
- ('quidly.svg','hackathon','hack','Quidly','Job board where companies lose a $5 deposit if they ghost an applicant for 72 hours.',['paypal','fastify','postgres'],'paypal ai hack'),
+ ('zenic.svg','retrieval','agents','Zenic','Nutrition RAG that cites sources and says when it does not know.',['bm25 + rerank','qdrant','ragas'],'demo ↗'),
  ('g-valuate.svg','hackathon','hack','G-valuate','One-button check for "digital arrest" scam calls, built for parents and first-time phone users.',['gemini','next.js','tts'],'promptwars blr'),
 ]
 for c in C: card(*c)
