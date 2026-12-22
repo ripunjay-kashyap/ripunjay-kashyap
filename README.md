@@ -41,7 +41,7 @@ most of what's below has a live demo you can try.
 
 | project | what it does | links |
 |:--|:--|:--|
-| **Alerion** | flood dispatch for a Guwahati scenario: messy reports in, approved volunteer assignments and live rerouting out | [code](https://github.com/ripunjay-kashyap/Alerion) · [live](https://alerion-two.vercel.app) |
+| **Alerion** | flood dispatch for a Guwahati scenario: messy reports in, approved volunteer assignments and live rerouting out | [code](https://github.com/ripunjay-kashyap/Alerion) |
 | **P6 Resource Allocator** | levels crews and machines across several Primavera P6 construction schedules at once. readme written for civil engineers, not devs | [code](https://github.com/ripunjay-kashyap/PRC) · [live](https://prc-coral.vercel.app) |
 
 ---
