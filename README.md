@@ -24,11 +24,22 @@ open to ai and full-stack roles.
 
 ---
 
-## builds
+## products i launched
 
 <p align="center">
 <a href="https://framejar.pages.dev/"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/framejar.svg" width="49%" alt="Framejar: free video and image tools that run in your browser" /></a>
 <a href="https://columly.app/"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/columly.svg" width="49%" alt="Columly: an upload link that cleans messy spreadsheets" /></a>
+</p>
+
+<p align="center">
+<b>framejar</b> → <a href="https://framejar.pages.dev/">framejar.pages.dev</a> &nbsp;·&nbsp; <b>columly</b> → <a href="https://columly.app/">columly.app</a>
+</p>
+
+---
+
+## builds
+
+<p align="center">
 <a href="https://github.com/ripunjay-kashyap/soundreverse"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/soundreverse.svg" width="49%" alt="SoundReverse: AI agents that return a mastering plan for a song" /></a>
 <a href="https://github.com/ripunjay-kashyap/MIMIC"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/mimic.svg" width="49%" alt="MIMIC: six AI personas that test your site" /></a>
 <a href="https://github.com/ripunjay-kashyap/audio-sonic-mcp"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/audio-sonic-mcp.svg" width="49%" alt="Audio Sonic MCP: tempo, key and stems for AI agents" /></a>
@@ -37,7 +48,7 @@ open to ai and full-stack roles.
 <a href="https://github.com/ripunjay-kashyap/Guru"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/guru.svg" width="49%" alt="Guru: finds the first wrong step in maths and physics working" /></a>
 </p>
 
-<sub>framejar, columly and shpsv2 open the live app. the rest open the code.</sub><br>
+<sub>click a card for the code. shpsv2 opens the live demo.</sub><br>
 <sub>try it: [soundreverse](https://soundreverse.vercel.app/) · [mimic](https://mimic-teal-one.vercel.app/) · [zenic video](https://youtu.be/H_UBmU1cgM8)</sub><br>
 <sub>case studies: [soundreverse](https://ripunjaykashyap.dev/work/soundreverse) · [mimic](https://ripunjaykashyap.dev/work/mimic) · [audio sonic mcp](https://ripunjaykashyap.dev/work/sonicmcp) · [zenic](https://ripunjaykashyap.dev/work/zenic) · [shpsv2](https://ripunjaykashyap.dev/work/shps)</sub>
 
