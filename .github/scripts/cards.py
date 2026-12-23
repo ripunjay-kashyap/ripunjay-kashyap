@@ -47,7 +47,7 @@ C=[
  ('framejar.svg','creator tools','voice','Framejar','Free video and image tools for Shorts, Reels and YouTube. Your files never leave your device.',['astro','react','ffmpeg'],'live ↗'),
  ('columly.svg','data cleaning','table','Columly','An upload link that cleans your clients\' messy spreadsheets and emails you the clean file.',['next.js','postgres','gemini'],'live ↗'),
  ('soundreverse.svg','voice & audio','voice','SoundReverse','Upload a song and AI agents return a mastering plan. A critic checks the settings and sends bad ones back.',['langgraph','groq','fastapi'],'live ↗'),
- ('mimic.svg','agents','agents','MIMIC','Six AI personas test your site and show where they got stuck, with the evidence.',['langgraph','playwright','fastapi'],'live ↗'),
+ ('mimic.svg','agents','agents','MIMIC','Six AI personas test your site and show where they got stuck, with the evidence.',['langgraph','playwright','fastapi'],'code'),
  ('audio-sonic-mcp.svg','voice & audio','voice','Audio Sonic MCP','Reads a song\'s tempo, key and stems so AI agents can work with it.',['fastmcp','pytorch'],'open source'),
  ('zenic.svg','retrieval','agents','Zenic','A nutrition and exercise assistant that cites its sources.',['langgraph','qdrant'],'video demo'),
  ('shps.svg','prediction','curve','SHPSv2','Estimates how long a structure has before it needs maintenance, and shows why.',['xgboost','keras','shap'],'demo ↗'),

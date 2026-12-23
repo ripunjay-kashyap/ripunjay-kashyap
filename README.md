@@ -49,7 +49,7 @@ open to ai and full-stack roles.
 </p>
 
 <sub>click a card for the code. shpsv2 opens the live demo.</sub><br>
-<sub>try it: [soundreverse](https://soundreverse.vercel.app/) · [mimic](https://mimic-teal-one.vercel.app/) · [zenic video](https://youtu.be/H_UBmU1cgM8)</sub><br>
+<sub>try it: [soundreverse](https://soundreverse.vercel.app/) · [zenic video](https://youtu.be/H_UBmU1cgM8)</sub><br>
 <sub>case studies: [soundreverse](https://ripunjaykashyap.dev/work/soundreverse) · [mimic](https://ripunjaykashyap.dev/work/mimic) · [audio sonic mcp](https://ripunjaykashyap.dev/work/sonicmcp) · [zenic](https://ripunjaykashyap.dev/work/zenic) · [shpsv2](https://ripunjaykashyap.dev/work/shps)</sub>
 
 ### hackathon wins
