@@ -16,8 +16,10 @@ def motif(kind):
         pts=[(330,170),(362,148),(392,176),(366,192),(400,150)]
         lines=''.join(f'<line x1="{a[0]}" y1="{a[1]}" x2="{b[0]}" y2="{b[1]}" stroke="{O}" stroke-opacity=".22" stroke-width="2"/>' for a,b in [(pts[0],pts[1]),(pts[1],pts[2]),(pts[2],pts[3]),(pts[0],pts[3]),(pts[1],pts[4])])
         return lines+''.join(f'<circle cx="{x}" cy="{y}" r="5" fill="{O}" opacity=".35"/>' for x,y in pts)
-    if kind=='hack':    # clock ring
-        return f'<circle cx="368" cy="166" r="24" fill="none" stroke="{O}" stroke-opacity=".25" stroke-width="4"/><path d="M368 166 L368 150 M368 166 L380 172" stroke="{O}" stroke-opacity=".4" stroke-width="3" stroke-linecap="round"/>'
+    if kind=='table':   # spreadsheet cells
+        return ''.join(f'<rect x="{326+c*27}" y="{140+r*16}" width="23" height="12" rx="2.5" fill="{O}" opacity="{.4 if r==0 else .2}"/>' for r in range(4) for c in range(3))
+    if kind=='curve':   # wear over time
+        return f'<path d="M322 142 C352 144 376 154 400 192" fill="none" stroke="{O}" stroke-opacity=".4" stroke-width="3" stroke-linecap="round"/><path d="M322 194 H402" stroke="{O}" stroke-opacity=".22" stroke-width="2"/>'
     return ''
 
 def card(fn, cat, kind, title, desc, tags, corner):
@@ -42,20 +44,22 @@ def card(fn, cat, kind, title, desc, tags, corner):
     open(OUT+fn,'w').write(svg)
 
 C=[
- ('guru.svg','ai tutor','agents','Guru','Finds the first wrong step in handwritten maths and physics working, checked with SymPy, without giving the answer away.',['sympy','fastapi','gemini'],'live ↗'),
- ('soundreverse.svg','voice & audio','voice','SoundReverse','Reverse-engineers the EQ, compression and gain used to master a track, from stems.',['langgraph','demucs','modal'],'live ↗'),
- ('audio-sonic-mcp.svg','voice & audio','voice','Audio Sonic MCP','MCP server that pulls tempo, key, stems and a CLAP embedding from any song. Offline, no API keys.',['fastmcp','pytorch','clap'],'mcp'),
- ('mimic.svg','agents','agents','MIMIC','Six AI personas test your site in parallel and report where they got stuck, with screenshots.',['langgraph','playwright','fastapi'],'live ↗'),
- ('zenic.svg','retrieval','agents','Zenic','Nutrition RAG that cites sources and says when it does not know.',['bm25 + rerank','qdrant','ragas'],'demo ↗'),
- ('g-valuate.svg','hackathon','hack','G-valuate','One-button check for "digital arrest" scam calls, built for parents and first-time phone users.',['gemini','next.js','tts'],'promptwars blr'),
+ ('framejar.svg','creator tools','voice','Framejar','Free video and image tools for Shorts, Reels and YouTube. Your files never leave your device.',['astro','react','ffmpeg'],'live ↗'),
+ ('columly.svg','data cleaning','table','Columly','An upload link that cleans your clients\' messy spreadsheets and emails you the clean file.',['next.js','postgres','gemini'],'live ↗'),
+ ('soundreverse.svg','voice & audio','voice','SoundReverse','Upload a song and AI agents return a mastering plan. A critic checks the settings and sends bad ones back.',['langgraph','groq','fastapi'],'live ↗'),
+ ('mimic.svg','agents','agents','MIMIC','Six AI personas test your site and show where they got stuck, with the evidence.',['langgraph','playwright','fastapi'],'live ↗'),
+ ('audio-sonic-mcp.svg','voice & audio','voice','Audio Sonic MCP','Reads a song\'s tempo, key and stems so AI agents can work with it.',['fastmcp','pytorch'],'open source'),
+ ('zenic.svg','retrieval','agents','Zenic','A nutrition and exercise assistant that cites its sources.',['langgraph','qdrant'],'video demo'),
+ ('shps.svg','prediction','curve','SHPSv2','Estimates how long a structure has before it needs maintenance, and shows why.',['xgboost','keras','shap'],'demo ↗'),
+ ('guru.svg','ai tutor','agents','Guru','Finds the first wrong step in handwritten maths and physics working, checked with SymPy, without giving the answer away.',['sympy','fastapi','gemini'],'code'),
 ]
 for c in C: card(*c)
 
 # terminal
-L=[('$','whoami'),('','ripunjay kashyap · ai + backend engineer · bengaluru'),
-   ('$','cat focus.txt'),('','voice ai: stt + tts pipelines, self-hosted speech models on gpu'),('','also: multi-agent pipelines, rag with evals, backends that don\'t time out'),
+L=[('$','whoami'),('','ripunjay kashyap · ai systems engineer · bengaluru'),
+   ('$','cat focus.txt'),('','ai agents, audio tools and prediction models'),('','and the apps around them'),
    ('$','ls achievements/'),('','3x-hackathon-winner   ieee-iciss-2025   b.e-cse-2025'),
-   ('$','cat status.txt'),('','open to ai + backend roles  →  linkedin.com/in/ripunjay-kashyap')]
+   ('$','cat status.txt'),('','open to ai + full-stack roles  →  linkedin.com/in/ripunjay-kashyap')]
 y0=74; rows=''
 for i,(p,t) in enumerate(L):
     y=y0+i*24; d=0.35+i*0.32
