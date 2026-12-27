@@ -20,6 +20,10 @@ def motif(kind):
         return ''.join(f'<rect x="{326+c*27}" y="{140+r*16}" width="23" height="12" rx="2.5" fill="{O}" opacity="{.4 if r==0 else .2}"/>' for r in range(4) for c in range(3))
     if kind=='curve':   # wear over time
         return f'<path d="M322 142 C352 144 376 154 400 192" fill="none" stroke="{O}" stroke-opacity=".4" stroke-width="3" stroke-linecap="round"/><path d="M322 194 H402" stroke="{O}" stroke-opacity=".22" stroke-width="2"/>'
+    if kind=='waves':   # moving wallpaper
+        return ''.join(f'<path d="M318 {150+i*14} q11 -12 22 0 t22 0 t22 0 t22 0" fill="none" stroke="{O}" stroke-opacity="{.42-.1*i:.2f}" stroke-width="3" stroke-linecap="round"/>' for i in range(4))
+    if kind=='files':   # sorted files
+        return ''.join(f'<rect x="{326+i*20}" y="{146+i*10}" width="34" height="26" rx="4" fill="{BG}" stroke="{O}" stroke-opacity="{.25+.1*i:.2f}" stroke-width="2"/>' for i in range(3))
     return ''
 
 def card(fn, cat, kind, title, desc, tags, corner):
@@ -44,14 +48,16 @@ def card(fn, cat, kind, title, desc, tags, corner):
     open(OUT+fn,'w').write(svg)
 
 C=[
+ ('fluvvo.svg','mac app','waves','Fluvvo','Live wallpapers for Mac that move with your music.',['swift','metal'],'live ↗'),
  ('framejar.svg','creator tools','voice','Framejar','Free video and image tools for Shorts, Reels and YouTube. Your files never leave your device.',['astro','react','ffmpeg'],'live ↗'),
- ('columly.svg','data cleaning','table','Columly','An upload link that cleans your clients\' messy spreadsheets and emails you the clean file.',['next.js','postgres','gemini'],'live ↗'),
- ('soundreverse.svg','voice & audio','voice','SoundReverse','Upload a song and AI agents return a mastering plan. A critic checks the settings and sends bad ones back.',['langgraph','groq','fastapi'],'live ↗'),
+ ('columly.svg','data cleaning','table','Columly','An upload link that cleans your clients\' messy spreadsheets and emails you the clean file.',['next.js','postgres','llm apis'],'live ↗'),
+ ('stow.svg','mac app','files','Stow','A Mac app that names and sorts the files in any messy folder.',['swift','apple intelligence'],'coming soon'),
+ ('soundreverse.svg','voice & audio','voice','SoundReverse','Upload a song and AI agents return a mastering plan. A critic checks the settings and sends bad ones back.',['langgraph','llm apis','fastapi'],'live ↗'),
  ('mimic.svg','agents','agents','MIMIC','Six AI personas test your site and show where they got stuck, with the evidence.',['langgraph','playwright','fastapi'],'code'),
  ('audio-sonic-mcp.svg','voice & audio','voice','Audio Sonic MCP','Reads a song\'s tempo, key and stems so AI agents can work with it.',['fastmcp','pytorch'],'open source'),
  ('zenic.svg','retrieval','agents','Zenic','A nutrition and exercise assistant that cites its sources.',['langgraph','qdrant'],'video demo'),
  ('shps.svg','prediction','curve','SHPSv2','Estimates how long a structure has before it needs maintenance, and shows why.',['xgboost','keras','shap'],'demo ↗'),
- ('guru.svg','ai tutor','agents','Guru','Finds the first wrong step in handwritten maths and physics working, checked with SymPy, without giving the answer away.',['sympy','fastapi','gemini'],'code'),
+ ('guru.svg','ai tutor','agents','Guru','Finds the first wrong step in handwritten maths and physics working, checked with SymPy, without giving the answer away.',['sympy','fastapi','llm apis'],'code'),
 ]
 for c in C: card(*c)
 

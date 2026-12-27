@@ -1,13 +1,13 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,60:3A1608,100:FF5A1F&height=190&section=header&text=Ripunjay%20Kashyap&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=ships%20stuff.%20mostly%20works.&descSize=17&descAlignY=58&descAlign=50" width="100%" alt="Ripunjay Kashyap" />
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=C9D1D9&center=true&vCenter=true&width=520&lines=ai+systems+engineer+%C2%B7+bengaluru;ai+agents%2C+audio+tools%2C+prediction+models;3x+hackathon+winner;primary+author+%C2%B7+ieee+iciss+2025;open+to+ai+%2B+full-stack+roles" alt="typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=C9D1D9&center=true&vCenter=true&width=520&lines=ai+systems+engineer+%C2%B7+bengaluru;ai+agents%2C+audio+tools%2C+prediction+models;fluvvo%2C+framejar+and+columly+are+live;3x+hackathon+winner;co-author+%C2%B7+ieee+iciss+2025;open+to+ai+%2B+full-stack+roles" alt="typing intro" />
 </p>
 
 <p align="center">
 hi, i'm ripun. ai systems engineer in bengaluru.<br>
 i build ai agents, audio tools and prediction models, and the apps around them.<br>
-3x hackathon winner. primary author of a paper on ieee xplore.<br>
+3x hackathon winner. co-author of a paper on ieee xplore.<br>
 open to ai and full-stack roles.
 </p>
 
@@ -24,15 +24,18 @@ open to ai and full-stack roles.
 
 ---
 
-## products i launched
+## products
 
 <p align="center">
+<a href="https://fluvvo.app/"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/fluvvo.svg" width="49%" alt="Fluvvo: live wallpapers for Mac that move with your music" /></a>
 <a href="https://framejar.pages.dev/"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/framejar.svg" width="49%" alt="Framejar: free video and image tools that run in your browser" /></a>
 <a href="https://columly.app/"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/columly.svg" width="49%" alt="Columly: an upload link that cleans messy spreadsheets" /></a>
+<a href="https://ripunjaykashyap.dev/assets/stow-film.mp4"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/stow.svg" width="49%" alt="Stow, coming soon: a Mac app that names and sorts the files in any messy folder" /></a>
 </p>
 
 <p align="center">
-<b>framejar</b> → <a href="https://framejar.pages.dev/">framejar.pages.dev</a> &nbsp;·&nbsp; <b>columly</b> → <a href="https://columly.app/">columly.app</a>
+<b>fluvvo</b> → <a href="https://fluvvo.app/">fluvvo.app</a> &nbsp;·&nbsp; <b>framejar</b> → <a href="https://framejar.pages.dev/">framejar.pages.dev</a> &nbsp;·&nbsp; <b>columly</b> → <a href="https://columly.app/">columly.app</a><br>
+<b>stow</b> is coming soon → <a href="https://ripunjaykashyap.dev/assets/stow-film.mp4">launch film</a>
 </p>
 
 ---
@@ -79,12 +82,12 @@ a simpler way to shop for products you can trust. it compares prices and ratings
 
 ## research
 
-**AR/VR based Campus Navigation System (CNS)** · primary author<br>
+**AR/VR based Campus Navigation System (CNS)** · co-author and developer<br>
 <sub>2025 7th International Conference on Intelligent Sustainable Systems (ICISS) · published on IEEE Xplore · March 2025</sub>
 
 An AR/VR navigation system for a university campus: manually collected GPS data, ARCore-based AR guidance, voice-guided and customizable routes for accessibility, and live updates for events and closures. The production app is an in-house university project; the web demo below is my independent rebuild of the concept.
 
-[paper](https://doi.org/10.1109/ICISS63372.2025.11076255) · [web demo](https://campus-navigation-poc.vercel.app) · [demo video](https://youtu.be/HJCqn9e7Oqo) · [code](https://github.com/ripunjay-kashyap/campus-navigation-poc)
+[about the research](https://ripunjaykashyap.dev/research/campus-navigation) · [paper](https://doi.org/10.1109/ICISS63372.2025.11076255) · [web demo](https://campus-navigation-poc.vercel.app) · [demo video](https://youtu.be/HJCqn9e7Oqo) · [code](https://github.com/ripunjay-kashyap/campus-navigation-poc)
 
 ---
 
@@ -119,16 +122,17 @@ An AR/VR navigation system for a university campus: manually collected GPS data,
 ## stack
 
 <p align="center">
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,react,nextjs,fastapi,tailwind,pytorch,tensorflow,sklearn,postgres,supabase,docker,vercel,linux&perline=15" alt="stack icons" /></a>
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,swift,react,nextjs,fastapi,tailwind,pytorch,tensorflow,sklearn,postgres,supabase,docker,gcp,vercel,linux&perline=16" alt="stack icons" /></a>
 </p>
 
 | | |
 |:--|:--|
-| **ai & agents** | LangGraph · MCP (FastMCP) · RAG · Vercel AI SDK · Gemini · Groq · Qdrant · ChromaDB · RAGAS · LLM-as-judge evals |
+| **ai & agents** | LangGraph · MCP (FastMCP) · RAG · LangSmith · Qdrant · ChromaDB · RAGAS · LLM-as-judge evals |
+| **mac apps** | Swift · Metal |
 | **full-stack** | Python · TypeScript · React · Next.js · FastAPI · Flask · Pydantic v2 · Zod · Drizzle ORM · Tailwind CSS · TanStack |
 | **ml & audio** | PyTorch · XGBoost · Keras / LSTM · Scikit-Learn · SHAP · WhisperX · Kokoro / Qwen TTS · HTDemucs · CLAP · Librosa |
-| **cloud** | PostgreSQL (Neon) · Supabase · Docker · Modal · Vercel · Render · Resend · LangSmith · Git · Linux |
-| **testing & tools** | Playwright · Vitest · Claude Code |
+| **cloud** | Google Cloud Run · Docker · Vercel · Modal · PostgreSQL · Supabase · Neon · Resend · Git · Linux |
+| **testing & tools** | Playwright · Vitest · Claude Code · Antigravity |
 
 ---
 
