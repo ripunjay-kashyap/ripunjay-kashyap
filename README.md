@@ -1,13 +1,13 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,60:3A1608,100:FF5A1F&height=190&section=header&text=Ripunjay%20Kashyap&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=ships%20stuff.%20mostly%20works.&descSize=17&descAlignY=58&descAlign=50" width="100%" alt="Ripunjay Kashyap" />
+<img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/banner.svg" width="100%" alt="Ripunjay Kashyap, AI systems engineer &amp; founder. A laptop drawn in characters shows four products: Fluvvo, Framejar and Columly are live, Stow is being built." />
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=C9D1D9&center=true&vCenter=true&width=520&lines=ai+systems+engineer+%C2%B7+bengaluru;ai+agents%2C+audio+tools%2C+prediction+models;fluvvo%2C+framejar+and+columly+are+live;3x+hackathon+winner;co-author+%C2%B7+ieee+iciss+2025;open+to+ai+%2B+full-stack+roles" alt="typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2600&pause=900&color=C9D1D9&center=true&vCenter=true&width=520&lines=i+build+ai+products+and+run+them;fluvvo%2C+framejar+and+columly+are+live;now+building+stow+for+mac;3x+hackathon+winner%2C+all+solo;co-author+%C2%B7+ieee+iciss+2025;open+to+ai+%2B+full-stack+roles" alt="typing intro" />
 </p>
 
 <p align="center">
-hi, i'm ripun. ai systems engineer in bengaluru.<br>
-i build ai agents, audio tools and prediction models, and the apps around them.<br>
-3x hackathon winner. co-author of a paper on ieee xplore.<br>
+hi, i'm ripun, an ai systems engineer &amp; founder in bengaluru.<br>
+i design, build and run my own products. three are live and a fourth is on the way.<br>
+i also build ai agents and audio tools, and their code is open below.<br>
 open to ai and full-stack roles.
 </p>
 
@@ -20,33 +20,33 @@ open to ai and full-stack roles.
 
 ---
 
-<a href="https://www.linkedin.com/in/ripunjay-kashyap/"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/terminal.svg" width="100%" alt="whoami: Ripunjay Kashyap, AI systems engineer in Bengaluru. Focus: AI agents, audio tools and prediction models, and the apps around them. 3x hackathon winner, IEEE ICISS 2025, B.E. CSE 2025. Open to AI and full-stack roles." /></a>
+<a href="https://www.linkedin.com/in/ripunjay-kashyap/"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/terminal.svg" width="100%" alt="whoami: Ripunjay Kashyap, AI systems engineer &amp; founder in Bengaluru. Now: running Fluvvo, Framejar and Columly, building Stow, a Mac app for messy folders. 3x hackathon winner, IEEE ICISS 2025, B.E. CSE 2025. Open to AI and full-stack roles." /></a>
 
 ---
 
 ## products
 
-<p align="center">
-<a href="https://fluvvo.app/"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/fluvvo.svg" width="49%" alt="Fluvvo: live wallpapers for Mac that move with your music" /></a>
-<a href="https://framejar.pages.dev/"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/framejar.svg" width="49%" alt="Framejar: free video and image tools that run in your browser" /></a>
-<a href="https://columly.app/"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/columly.svg" width="49%" alt="Columly: an upload link that cleans messy spreadsheets" /></a>
-<a href="https://ripunjaykashyap.dev/assets/stow-film.mp4"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/stow.svg" width="49%" alt="Stow, coming soon: a Mac app that names and sorts the files in any messy folder" /></a>
-</p>
+**fluvvo** · [fluvvo.app](https://fluvvo.app/)<br>
+live wallpapers for your mac that move with the music you play.
 
-<p align="center">
-<b>fluvvo</b> → <a href="https://fluvvo.app/">fluvvo.app</a> &nbsp;·&nbsp; <b>framejar</b> → <a href="https://framejar.pages.dev/">framejar.pages.dev</a> &nbsp;·&nbsp; <b>columly</b> → <a href="https://columly.app/">columly.app</a><br>
-<b>stow</b> is coming soon → <a href="https://ripunjaykashyap.dev/assets/stow-film.mp4">launch film</a>
-</p>
+**framejar** · [framejar.pages.dev](https://framejar.pages.dev/)<br>
+trim, reframe and check videos for shorts, reels and youtube. it's free, and nothing gets uploaded.
+
+**columly** · [columly.app](https://columly.app/)<br>
+send clients one link. they upload a messy spreadsheet, and you get a clean csv by email.
+
+**stow** · coming soon · [launch film](https://ripunjaykashyap.dev/assets/stow-film.mp4)<br>
+one click names the files in a messy folder and sorts them, all on your mac.
 
 ---
 
 ## builds
 
 <p align="center">
-<a href="https://github.com/ripunjay-kashyap/soundreverse"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/soundreverse.svg" width="49%" alt="SoundReverse: AI agents that return a mastering plan for a song" /></a>
-<a href="https://github.com/ripunjay-kashyap/MIMIC"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/mimic.svg" width="49%" alt="MIMIC: six AI personas that test your site" /></a>
-<a href="https://github.com/ripunjay-kashyap/audio-sonic-mcp"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/audio-sonic-mcp.svg" width="49%" alt="Audio Sonic MCP: tempo, key and stems for AI agents" /></a>
-<a href="https://github.com/ripunjay-kashyap/zenic"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/zenic.svg" width="49%" alt="Zenic: a nutrition and exercise assistant that cites its sources" /></a>
+<a href="https://github.com/ripunjay-kashyap/soundreverse"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/soundreverse.svg" width="49%" alt="SoundReverse: upload a song, get a mastering plan" /></a>
+<a href="https://github.com/ripunjay-kashyap/MIMIC"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/mimic.svg" width="49%" alt="MIMIC: six AI personas try your site and show where they got stuck" /></a>
+<a href="https://github.com/ripunjay-kashyap/audio-sonic-mcp"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/audio-sonic-mcp.svg" width="49%" alt="Audio Sonic MCP: lets AI agents read a song's tempo, key and stems" /></a>
+<a href="https://github.com/ripunjay-kashyap/zenic"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/zenic.svg" width="49%" alt="Zenic: answers nutrition and exercise questions with sources" /></a>
 <a href="https://huggingface.co/spaces/Ripunk/shps-v2"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/shps.svg" width="49%" alt="SHPSv2: estimates how long a structure has before it needs maintenance" /></a>
 <a href="https://github.com/ripunjay-kashyap/Guru"><img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/guru.svg" width="49%" alt="Guru: finds the first wrong step in maths and physics working" /></a>
 </p>
@@ -61,15 +61,9 @@ built all three solo.
 
 | place | project | what it does | links |
 |:--|:--|:--|:--|
-| **2nd** · PromptWars x Quad Bengaluru, dec 2026 | **G-valuate** | checks a suspicious "police" video call and tells the person to hang up | [code](https://github.com/ripunjay-kashyap/G-valuate) |
-| **3rd** · Talk-N-Ops AI Build-A-Thon, nov 2026 | **Effort evals** | finds the cheapest Claude Code setting that still passes as many tests | [code](https://github.com/ripunjay-kashyap/nasiko/tree/hack/claude-code-effort-evals) |
-| **2nd** · Nuroen Agent Forge, oct 2026 | **Alerion** | ranks flood reports by urgency and finds the right responders | [code](https://github.com/ripunjay-kashyap/Alerion) |
-
-### everything else
-
-| project | what it does | links |
-|:--|:--|:--|
-| **P6 Resource Allocator** | levels crews and machines across several Primavera P6 construction schedules at once. readme written for civil engineers, not devs | [code](https://github.com/ripunjay-kashyap/PRC) |
+| **2nd** · PromptWars x Quad Bengaluru, dec 2026 | **G-valuate** | spots a fake "police" video call and tells the person out loud to hang up | [code](https://github.com/ripunjay-kashyap/G-valuate) |
+| **3rd** · Talk-N-Ops AI Build-A-Thon, nov 2026 | **Effort evals** | finds the cheapest Claude Code setting that still passes just as many tests | [code](https://github.com/ripunjay-kashyap/nasiko/tree/hack/claude-code-effort-evals) |
+| **2nd** · Nuroen Agent Forge, oct 2026 | **Alerion** | scores flood reports by urgency and finds responders. a person approves the sensitive ones | [code](https://github.com/ripunjay-kashyap/Alerion) |
 
 ---
 
@@ -95,27 +89,11 @@ An AR/VR navigation system for a university campus: manually collected GPS data,
 
 <img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/activity.svg" width="100%" alt="contributions over the last 12 months" />
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/hours.svg" width="49%" alt="when i commit" />
-<img src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/languages.svg" width="49%" alt="top languages" />
-</p>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/snake-light.svg" />
   <img alt="contribution snake" src="https://raw.githubusercontent.com/ripunjay-kashyap/ripunjay-kashyap/output/snake-dark.svg" width="100%" />
 </picture>
-
----
-
-## problems I hit
-
-| problem | fix |
-|:--|:--|
-| the cross-encoder ranked short nutrient tables below longer text chunks | inject BM25 candidates before reranking |
-| librosa can report double or half the real tempo | every tempo includes the engine that measured it |
-| a 70–95 s pipeline run exceeds HTTP timeouts | async job queue on Supabase |
-| an LLM reviewing another LLM's output | a rule-based critic with four physics checks |
 
 ---
 
@@ -138,4 +116,4 @@ An AR/VR navigation system for a university campus: manually collected GPS data,
 
 <p align="center"><sub>probably at a hackathon this weekend. say hi.</sub></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF5A1F,40:3A1608,100:0D1117&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5C4C2E,7:BBA672,12:FFF8E1,18:E2CF9C,32:8E7A4E,55:33291A,100:0D1117&height=110&section=footer" width="100%" alt="" />
